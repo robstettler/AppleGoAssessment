@@ -17,6 +17,8 @@ curl http://localhost:5001/health
 
 ## Testing
 
+Not complete but each file has some kind of test coverage, before production increase this coverage.
+
 ```bash
 go test -race ./...
 ```
